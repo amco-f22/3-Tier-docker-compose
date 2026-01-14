@@ -4,6 +4,7 @@
 ![Technologies](https://img.shields.io/badge/technologies-Spring_Security%20-green.svg)
 ![Technologies](https://img.shields.io/badge/technologies-Spring_Data_jpa%20-green.svg)
 ![Technologies](https://img.shields.io/badge/technologies-Thymeleaf_&_Bootstrap%20-purple.svg)
+![Deployment](https://img.shields.io/badge/deployment-Docker%20-blue.svg)
 
 # Expenses-Tracker-WebApp
 ## Overview
@@ -18,6 +19,8 @@ The Expenses Tracker App is a robust financial management solution developed usi
 - MySQL
 - Thymeleaf
 - Bootstrap
+- Docker
+- Docker Compose
 
 ## Features
 - **User Authentication and Authorization:** Securely sign up, sign in, and access the app with built-in authentication and authorization.
@@ -25,8 +28,30 @@ The Expenses Tracker App is a robust financial management solution developed usi
 - **Filtering:** Utilize the filtering feature to efficiently sort and view expenses based on various criteria.
 
 ## Getting Started
+
+### Option 1: Docker Deployment (Recommended)
+This project has been containerized and can be easily deployed using Docker.
+
+1. **Prerequisites:**
+Ensure you have Docker and Docker Compose installed on your system.
+
+2. **Clone the Repository:**
+`git clone https://github.com/sneh-create/Expenses-Tracker-WebApp.git`
+
+3. **Navigate to the project directory:**
+`cd Expenses-Tracker-WebApp`
+
+4. **Build and Run with Docker Compose:**
+`docker-compose up --build`
+
+The application will be available at `http://localhost:8080` once the containers are running.
+
+5. **Stop the containers:**
+`docker-compose down`
+
+### Option 2: Traditional Setup
 1. **Clone the Repository:**
-`git clone https://github.com/your-username/expenses-tracker.git`
+`git clone https://github.com/sneh-create/Expenses-Tracker-WebApp.git`
 
 2. **Configure Database:**
 Set up MySQL database and update the application.properties file with your database configuration.
@@ -51,8 +76,3 @@ Open your web browser and navigate to `http://localhost:8080`.
 ![Example Image](screenshots/7.png) <br>
 ![Example Image](screenshots/8.png) <br>
 
-## Contributions
-Contributions are welcome! If you find a bug or have suggestions for improvement, feel free to open an issue or create a pull request.
-
-## License
-This project is licensed under the MIT License.
