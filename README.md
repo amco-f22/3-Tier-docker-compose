@@ -36,10 +36,10 @@ This project has been containerized and can be easily deployed using Docker.
 Ensure you have Docker and Docker Compose installed on your system.
 
 2. **Clone the Repository:**
-`git clone https://github.com/sneh-create/Expenses-Tracker-WebApp.git`
+`git clone https://github.com/amco-f22/3-Tier-docker-compose.git`
 
 3. **Navigate to the project directory:**
-`cd Expenses-Tracker-WebApp`
+`cd 3-Tier-docker-compose`
 
 4. **Build and Run with Docker Compose:**
 `docker-compose up --build`
@@ -51,7 +51,7 @@ The application will be available at `http://localhost:8080` once the containers
 
 ### Option 2: Traditional Setup
 1. **Clone the Repository:**
-`git clone https://github.com/sneh-create/Expenses-Tracker-WebApp.git`
+`git clone https://github.com/amco-f22/3-Tier-docker-compose.git`
 
 2. **Configure Database:**
 Set up MySQL database and update the application.properties file with your database configuration.
